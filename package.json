@@ -1,0 +1,9 @@
+{
+  "name": "agent-resource-passport",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/invariants.mjs", "deploy": "tsx scripts/deploy.ts", "prove": "tsx scripts/prove-live.ts", "verify": "tsx scripts/verify.ts" },
+  "dependencies": { "genlayer-js": "1.1.8" },
+  "devDependencies": { "tsx": "4.19.2", "typescript": "5.9.3", "@types/node": "25.9.3" }
+}
+
