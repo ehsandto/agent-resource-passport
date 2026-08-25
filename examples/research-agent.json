@@ -1,0 +1,12 @@
+{
+  "agent": "medical-research-agent",
+  "mission": "Analyze peer-reviewed medical literature without handling patient records",
+  "resource": "PubMed API",
+  "resource_type": "public literature database",
+  "purpose": "retrieve article metadata and abstracts for literature synthesis",
+  "maximum_usage": "100 requests per hour",
+  "declared_dependencies": ["internet access", "pubmed public api"],
+  "dependency_statement": "Uses internet access and the public PubMed API only; no private patient data, payment credentials, external storage, or administrative access.",
+  "risk": "LOW"
+}
+
