@@ -17,10 +17,11 @@ Validators independently fetch content-addressed public evidence and rebuild the
 
 See [architecture](docs/ARCHITECTURE.md), [security](docs/SECURITY.md), and the [research-agent example](examples/research-agent.json).
 
+StudioNet deployment and finalized certificate: [live proofs](LIVE_PROOFS.md).
+
 ## Validation
 
 ```powershell
 genvm-lint check contracts/AgentResourcePassport.py
 node tests/invariants.mjs
 ```
-
